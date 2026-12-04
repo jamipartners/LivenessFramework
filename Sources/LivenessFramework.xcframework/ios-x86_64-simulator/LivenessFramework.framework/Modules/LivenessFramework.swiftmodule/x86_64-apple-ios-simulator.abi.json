@@ -16,141 +16,6 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "LivenessFramework",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "LivenessFramework"
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "LivenessImageManager",
-        "printedName": "LivenessImageManager",
-        "children": [
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "LivenessImageManager",
-                "printedName": "LivenessFramework.LivenessImageManager",
-                "usr": "s:17LivenessFramework0A12ImageManagerC"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:17LivenessFramework0A12ImageManagerCACycfc",
-            "mangledName": "$s17LivenessFramework0A12ImageManagerCACycfc",
-            "moduleName": "LivenessFramework",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Function",
-            "name": "saveImage",
-            "printedName": "saveImage(image:filename:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "UIImage",
-                "printedName": "UIKit.UIImage",
-                "usr": "c:objc(cs)UIImage"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:17LivenessFramework0A12ImageManagerC04saveC05image8filenameySo7UIImageC_SStF",
-            "mangledName": "$s17LivenessFramework0A12ImageManagerC04saveC05image8filenameySo7UIImageC_SStF",
-            "moduleName": "LivenessFramework",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "loadImage",
-            "printedName": "loadImage(filename:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "UIKit.UIImage?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UIImage",
-                    "printedName": "UIKit.UIImage",
-                    "usr": "c:objc(cs)UIImage"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:17LivenessFramework0A12ImageManagerC04loadC08filenameSo7UIImageCSgSS_tF",
-            "mangledName": "$s17LivenessFramework0A12ImageManagerC04loadC08filenameSo7UIImageCSgSS_tF",
-            "moduleName": "LivenessFramework",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "s:17LivenessFramework0A12ImageManagerC",
-        "mangledName": "$s17LivenessFramework0A12ImageManagerC",
-        "moduleName": "LivenessFramework",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -167,16 +32,6 @@
         "moduleName": "LivenessFramework"
       },
       {
-        "kind": "Import",
-        "name": "Vision",
-        "printedName": "Vision",
-        "declKind": "Import",
-        "moduleName": "LivenessFramework",
-        "declAttributes": [
-          "ImplementationOnly"
-        ]
-      },
-      {
         "kind": "TypeDecl",
         "name": "LivenessControllerDelegate",
         "printedName": "LivenessControllerDelegate",
@@ -184,7 +39,7 @@
           {
             "kind": "Function",
             "name": "sendBack",
-            "printedName": "sendBack(responseCode:responseMessage:responseData:imagePath:)",
+            "printedName": "sendBack(responseCode:responseMessage:faceMatchCode:livenessCode:responseData:imagePath:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -205,6 +60,18 @@
               },
               {
                 "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
                 "name": "Double",
                 "printedName": "Swift.Double",
                 "usr": "s:Sd"
@@ -217,12 +84,15 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:17LivenessFramework0A18ControllerDelegateP8sendBack12responseCode0G7Message0G4Data9imagePathySi_SSSdSStF",
-            "mangledName": "$s17LivenessFramework0A18ControllerDelegateP8sendBack12responseCode0G7Message0G4Data9imagePathySi_SSSdSStF",
+            "usr": "s:17LivenessFramework0A18ControllerDelegateP8sendBack12responseCode0G7Message09faceMatchH008livenessH00G4Data9imagePathySi_SSS2iSdSStF",
+            "mangledName": "$s17LivenessFramework0A18ControllerDelegateP8sendBack12responseCode0G7Message09faceMatchH008livenessH00G4Data9imagePathySi_SSS2iSdSStF",
             "moduleName": "LivenessFramework",
             "genericSig": "<τ_0_0 where τ_0_0 : LivenessFramework.LivenessControllerDelegate>",
             "sugared_genericSig": "<Self where Self : LivenessFramework.LivenessControllerDelegate>",
             "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
           }
@@ -234,7 +104,8 @@
         "genericSig": "<τ_0_0 : AnyObject>",
         "sugared_genericSig": "<Self : AnyObject>",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
         "conformances": [
           {
@@ -260,8 +131,8 @@
         "children": [
           {
             "kind": "Var",
-            "name": "imageUrl",
-            "printedName": "imageUrl",
+            "name": "IMAGE_URL",
+            "printedName": "IMAGE_URL",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -279,8 +150,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:17LivenessFramework11DetectionVCC8imageUrlSSSgvp",
-            "mangledName": "$s17LivenessFramework11DetectionVCC8imageUrlSSSgvp",
+            "usr": "s:17LivenessFramework11DetectionVCC9IMAGE_URLSSSgvp",
+            "mangledName": "$s17LivenessFramework11DetectionVCC9IMAGE_URLSSSgvp",
             "moduleName": "LivenessFramework",
             "declAttributes": [
               "HasInitialValue",
@@ -312,8 +183,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17LivenessFramework11DetectionVCC8imageUrlSSSgvg",
-                "mangledName": "$s17LivenessFramework11DetectionVCC8imageUrlSSSgvg",
+                "usr": "s:17LivenessFramework11DetectionVCC9IMAGE_URLSSSgvg",
+                "mangledName": "$s17LivenessFramework11DetectionVCC9IMAGE_URLSSSgvg",
                 "moduleName": "LivenessFramework",
                 "implicit": true,
                 "accessorKind": "get"
@@ -344,8 +215,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17LivenessFramework11DetectionVCC8imageUrlSSSgvs",
-                "mangledName": "$s17LivenessFramework11DetectionVCC8imageUrlSSSgvs",
+                "usr": "s:17LivenessFramework11DetectionVCC9IMAGE_URLSSSgvs",
+                "mangledName": "$s17LivenessFramework11DetectionVCC9IMAGE_URLSSSgvs",
                 "moduleName": "LivenessFramework",
                 "implicit": true,
                 "accessorKind": "set"
@@ -362,8 +233,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17LivenessFramework11DetectionVCC8imageUrlSSSgvM",
-                "mangledName": "$s17LivenessFramework11DetectionVCC8imageUrlSSSgvM",
+                "usr": "s:17LivenessFramework11DetectionVCC9IMAGE_URLSSSgvM",
+                "mangledName": "$s17LivenessFramework11DetectionVCC9IMAGE_URLSSSgvM",
                 "moduleName": "LivenessFramework",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -372,8 +243,8 @@
           },
           {
             "kind": "Var",
-            "name": "baseUrl",
-            "printedName": "baseUrl",
+            "name": "BASE_URL",
+            "printedName": "BASE_URL",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -391,8 +262,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:17LivenessFramework11DetectionVCC7baseUrlSSSgvp",
-            "mangledName": "$s17LivenessFramework11DetectionVCC7baseUrlSSSgvp",
+            "usr": "s:17LivenessFramework11DetectionVCC8BASE_URLSSSgvp",
+            "mangledName": "$s17LivenessFramework11DetectionVCC8BASE_URLSSSgvp",
             "moduleName": "LivenessFramework",
             "declAttributes": [
               "HasInitialValue",
@@ -424,8 +295,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17LivenessFramework11DetectionVCC7baseUrlSSSgvg",
-                "mangledName": "$s17LivenessFramework11DetectionVCC7baseUrlSSSgvg",
+                "usr": "s:17LivenessFramework11DetectionVCC8BASE_URLSSSgvg",
+                "mangledName": "$s17LivenessFramework11DetectionVCC8BASE_URLSSSgvg",
                 "moduleName": "LivenessFramework",
                 "implicit": true,
                 "accessorKind": "get"
@@ -456,8 +327,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17LivenessFramework11DetectionVCC7baseUrlSSSgvs",
-                "mangledName": "$s17LivenessFramework11DetectionVCC7baseUrlSSSgvs",
+                "usr": "s:17LivenessFramework11DetectionVCC8BASE_URLSSSgvs",
+                "mangledName": "$s17LivenessFramework11DetectionVCC8BASE_URLSSSgvs",
                 "moduleName": "LivenessFramework",
                 "implicit": true,
                 "accessorKind": "set"
@@ -474,8 +345,233 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17LivenessFramework11DetectionVCC7baseUrlSSSgvM",
-                "mangledName": "$s17LivenessFramework11DetectionVCC7baseUrlSSSgvM",
+                "usr": "s:17LivenessFramework11DetectionVCC8BASE_URLSSSgvM",
+                "mangledName": "$s17LivenessFramework11DetectionVCC8BASE_URLSSSgvM",
+                "moduleName": "LivenessFramework",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "buttonColor",
+            "printedName": "buttonColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17LivenessFramework11DetectionVCC11buttonColorSSSgvp",
+            "mangledName": "$s17LivenessFramework11DetectionVCC11buttonColorSSSgvp",
+            "moduleName": "LivenessFramework",
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17LivenessFramework11DetectionVCC11buttonColorSSSgvg",
+                "mangledName": "$s17LivenessFramework11DetectionVCC11buttonColorSSSgvg",
+                "moduleName": "LivenessFramework",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17LivenessFramework11DetectionVCC11buttonColorSSSgvs",
+                "mangledName": "$s17LivenessFramework11DetectionVCC11buttonColorSSSgvs",
+                "moduleName": "LivenessFramework",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17LivenessFramework11DetectionVCC11buttonColorSSSgvM",
+                "mangledName": "$s17LivenessFramework11DetectionVCC11buttonColorSSSgvM",
+                "moduleName": "LivenessFramework",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "buttonTextColor",
+            "printedName": "buttonTextColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17LivenessFramework11DetectionVCC15buttonTextColorSSSgvp",
+            "mangledName": "$s17LivenessFramework11DetectionVCC15buttonTextColorSSSgvp",
+            "moduleName": "LivenessFramework",
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17LivenessFramework11DetectionVCC15buttonTextColorSSSgvg",
+                "mangledName": "$s17LivenessFramework11DetectionVCC15buttonTextColorSSSgvg",
+                "moduleName": "LivenessFramework",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17LivenessFramework11DetectionVCC15buttonTextColorSSSgvs",
+                "mangledName": "$s17LivenessFramework11DetectionVCC15buttonTextColorSSSgvs",
+                "moduleName": "LivenessFramework",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17LivenessFramework11DetectionVCC15buttonTextColorSSSgvM",
+                "mangledName": "$s17LivenessFramework11DetectionVCC15buttonTextColorSSSgvM",
                 "moduleName": "LivenessFramework",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -610,8 +706,7 @@
               "Preconcurrency",
               "Custom",
               "Override",
-              "AccessControl",
-              "RawDocComment"
+              "AccessControl"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -638,6 +733,72 @@
             "moduleName": "LivenessFramework",
             "overriding": true,
             "objc_name": "viewWillAppear:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "viewDidAppear",
+            "printedName": "viewDidAppear(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@LivenessFramework@objc(cs)DetectionVC(im)viewDidAppear:",
+            "mangledName": "$s17LivenessFramework11DetectionVCC13viewDidAppearyySbF",
+            "moduleName": "LivenessFramework",
+            "overriding": true,
+            "objc_name": "viewDidAppear:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "viewWillDisappear",
+            "printedName": "viewWillDisappear(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@LivenessFramework@objc(cs)DetectionVC(im)viewWillDisappear:",
+            "mangledName": "$s17LivenessFramework11DetectionVCC17viewWillDisappearyySbF",
+            "moduleName": "LivenessFramework",
+            "overriding": true,
+            "objc_name": "viewWillDisappear:",
             "declAttributes": [
               "Dynamic",
               "ObjC",
@@ -678,48 +839,6 @@
               "Custom",
               "Override",
               "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "traitCollectionDidChange",
-            "printedName": "traitCollectionDidChange(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "UIKit.UITraitCollection?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UITraitCollection",
-                    "printedName": "UIKit.UITraitCollection",
-                    "usr": "c:objc(cs)UITraitCollection"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@LivenessFramework@objc(cs)DetectionVC(im)traitCollectionDidChange:",
-            "mangledName": "$s17LivenessFramework11DetectionVCC24traitCollectionDidChangeyySo07UITraitF0CSgF",
-            "moduleName": "LivenessFramework",
-            "overriding": true,
-            "objc_name": "traitCollectionDidChange:",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Preconcurrency",
-              "Custom",
-              "Override",
-              "AccessControl",
-              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -1109,6 +1228,245 @@
       },
       {
         "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "LivenessFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreML",
+        "printedName": "CoreML",
+        "declKind": "Import",
+        "moduleName": "LivenessFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreVideo",
+        "printedName": "CoreVideo",
+        "declKind": "Import",
+        "moduleName": "LivenessFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "Vision",
+        "printedName": "Vision",
+        "declKind": "Import",
+        "moduleName": "LivenessFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "Accelerate",
+        "printedName": "Accelerate",
+        "declKind": "Import",
+        "moduleName": "LivenessFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "LivenessFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreVideo",
+        "printedName": "CoreVideo",
+        "declKind": "Import",
+        "moduleName": "LivenessFramework"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "LivenessFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "LivenessFramework"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LivenessImageManager",
+        "printedName": "LivenessImageManager",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LivenessImageManager",
+                "printedName": "LivenessFramework.LivenessImageManager",
+                "usr": "s:17LivenessFramework0A12ImageManagerC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:17LivenessFramework0A12ImageManagerCACycfc",
+            "mangledName": "$s17LivenessFramework0A12ImageManagerCACycfc",
+            "moduleName": "LivenessFramework",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "saveImage",
+            "printedName": "saveImage(image:filename:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIImage",
+                "printedName": "UIKit.UIImage",
+                "usr": "c:objc(cs)UIImage"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17LivenessFramework0A12ImageManagerC04saveC05image8filenameySo7UIImageC_SStF",
+            "mangledName": "$s17LivenessFramework0A12ImageManagerC04saveC05image8filenameySo7UIImageC_SStF",
+            "moduleName": "LivenessFramework",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "loadImage",
+            "printedName": "loadImage(filename:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIImage?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIImage",
+                    "printedName": "UIKit.UIImage",
+                    "usr": "c:objc(cs)UIImage"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17LivenessFramework0A12ImageManagerC04loadC08filenameSo7UIImageCSgSS_tF",
+            "mangledName": "$s17LivenessFramework0A12ImageManagerC04loadC08filenameSo7UIImageCSgSS_tF",
+            "moduleName": "LivenessFramework",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "saveSelfie",
+            "printedName": "saveSelfie(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIImage",
+                "printedName": "UIKit.UIImage",
+                "usr": "c:objc(cs)UIImage"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17LivenessFramework0A12ImageManagerC10saveSelfieySSSgSo7UIImageCF",
+            "mangledName": "$s17LivenessFramework0A12ImageManagerC10saveSelfieySSSgSo7UIImageCF",
+            "moduleName": "LivenessFramework",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:17LivenessFramework0A12ImageManagerC",
+        "mangledName": "$s17LivenessFramework0A12ImageManagerC",
+        "moduleName": "LivenessFramework",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreML",
+        "printedName": "CoreML",
+        "declKind": "Import",
+        "moduleName": "LivenessFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -1142,93 +1500,506 @@
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 735,
+      "offset": 1898,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3212,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3433,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3474,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "StringLiteral",
+      "offset": 3603,
+      "length": 31,
+      "value": "\"camera_frame_processing_queue\""
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3895,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
       "kind": "Array",
-      "offset": 785,
+      "offset": 3948,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
-      "kind": "StringLiteral",
-      "offset": 968,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1043,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 1236,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1271,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
-      "kind": "FloatLiteral",
-      "offset": 1332,
-      "length": 3,
-      "value": "0.0"
-    },
-    {
-      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1382,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1435,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1475,
+      "offset": 3985,
       "length": 1,
       "value": "3"
     },
     {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4083,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4166,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4202,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "Array",
+      "offset": 4364,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4402,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4448,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "Array",
+      "offset": 4591,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4631,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4894,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "FloatLiteral",
+      "offset": 4956,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4991,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7144,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7894,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7973,
+      "length": 2,
+      "value": "40"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "StringLiteral",
+      "offset": 9532,
+      "length": 9,
+      "value": "\"#393C39\""
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13128,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Controller\/DetectionVC.swift",
+      "kind": "FloatLiteral",
+      "offset": 19704,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/ResultController\/ResultVC.swift",
+      "kind": "BooleanLiteral",
+      "offset": 556,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Constant\/Constant.swift",
       "kind": "StringLiteral",
-      "offset": 119,
+      "offset": 118,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Constant\/Constant.swift",
       "kind": "StringLiteral",
-      "offset": 139,
+      "offset": 208,
       "length": 12,
       "value": "\"face-match\""
     },
     {
       "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/LivenessViewModel\/LivenessViewModel.swift",
       "kind": "Array",
-      "offset": 293,
+      "offset": 325,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "FloatLiteral",
+      "offset": 2448,
+      "length": 4,
+      "value": "0.60"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "FloatLiteral",
+      "offset": 2499,
+      "length": 4,
+      "value": "0.40"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "FloatLiteral",
+      "offset": 2554,
+      "length": 4,
+      "value": "0.95"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "FloatLiteral",
+      "offset": 2644,
+      "length": 4,
+      "value": "0.35"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2718,
+      "length": 3,
+      "value": "128"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2806,
+      "length": 3,
+      "value": "224"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "FloatLiteral",
+      "offset": 12579,
+      "length": 4,
+      "value": "0.25"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "FloatLiteral",
+      "offset": 18058,
+      "length": 4,
+      "value": "15.0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "FloatLiteral",
+      "offset": 18369,
+      "length": 4,
+      "value": "0.12"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "FloatLiteral",
+      "offset": 18421,
+      "length": 4,
+      "value": "0.10"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "FloatLiteral",
+      "offset": 18473,
+      "length": 4,
+      "value": "0.25"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "FloatLiteral",
+      "offset": 19111,
+      "length": 4,
+      "value": "0.30"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/LivenessDetectionService.swift",
+      "kind": "BooleanLiteral",
+      "offset": 19505,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1614,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 2132,
+      "length": 4,
+      "value": "40.0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 2186,
+      "length": 5,
+      "value": "0.025"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 2241,
+      "length": 4,
+      "value": "0.50"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 2295,
+      "length": 4,
+      "value": "0.20"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 2349,
+      "length": 5,
+      "value": "120.0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3768,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 3807,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 3814,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 3824,
+      "length": 3,
+      "value": "2.0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3862,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3916,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3971,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4088,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4125,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4509,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4513,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4523,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4527,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4551,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4560,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4588,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4597,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4832,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4911,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4964,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4980,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5220,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Documents\/IOS Projects\/LivenessFramework\/LivenessFramework\/FaceDetection\/Liveness\/ArtifactDetector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5224,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mustafa\/Library\/Developer\/Xcode\/DerivedData\/LivenessFramework-dsdgnqbjoayyilczemlzcywjyhpu\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LivenessFramework\/IntermediateBuildFilesPath\/LivenessFramework.build\/Release-iphonesimulator\/LivenessFramework.build\/DerivedSources\/CoreMLGenerated\/MiniFASNet\/MiniFASNet.swift",
+      "kind": "Array",
+      "offset": 397,
+      "length": 9,
+      "value": "[\"input\"]"
     },
     {
       "filePath": "\/Users\/mustafa\/Library\/Developer\/Xcode\/DerivedData\/LivenessFramework-dsdgnqbjoayyilczemlzcywjyhpu\/Build\/Intermediates.noindex\/ArchiveIntermediates\/LivenessFramework\/IntermediateBuildFilesPath\/LivenessFramework.build\/Release-iphonesimulator\/LivenessFramework.build\/DerivedSources\/GeneratedAssetSymbols.swift",

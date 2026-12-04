@@ -373,7 +373,6 @@ extern "C" {
 #if defined(__OBJC__)
 
 @class UIBarButtonItem;
-@class UITraitCollection;
 @class NSString;
 @class NSBundle;
 @class NSCoder;
@@ -381,10 +380,13 @@ SWIFT_CLASS("_TtC17LivenessFramework11DetectionVC")
 @interface DetectionVC : UIViewController
 - (void)viewDidLoad;
 - (void)viewWillAppear:(BOOL)animated;
+- (void)viewDidAppear:(BOOL)animated;
+- (void)viewWillDisappear:(BOOL)animated;
 - (void)viewDidDisappear:(BOOL)animated;
+/// Asks before ending the session. Capture and the 30 s limit keep running while
+/// the popup is up; if the session ends meanwhile (match, time out), the popup
+/// is closed with the screen and OK does nothing (<code>finish</code> runs once).
 - (void)backWithSender:(UIBarButtonItem * _Nonnull)sender;
-/// Called automatically by UIKit whenever the user changes Light/Dark mode on the device.
-- (void)traitCollectionDidChange:(UITraitCollection * _Nullable)previousTraitCollection;
 - (nonnull instancetype)initWithNibName:(NSString * _Nullable)nibNameOrNil bundle:(NSBundle * _Nullable)nibBundleOrNil OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
 @end

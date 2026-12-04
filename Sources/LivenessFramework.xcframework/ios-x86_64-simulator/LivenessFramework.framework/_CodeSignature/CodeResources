@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		6BZLBmuOlnFY+WslLdR8fMwHMoc=
+		+LprV5b0JmQqAE0OTrJnRpd3jYg=
 		</data>
 		<key>Base.lproj/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib</key>
 		<data>
@@ -38,11 +38,11 @@
 		</data>
 		<key>Base.lproj/Main.storyboardc/Uge-Av-Qr3-view-cKI-iz-Xm0.nib</key>
 		<data>
-		j8uLlVHhT8lkSQSAmOj7w8aeGS8=
+		caYQ0UteFYyc0Hwws0yslY2URcs=
 		</data>
 		<key>Headers/LivenessFramework-Swift.h</key>
 		<data>
-		4oSQUjhr/vQMYgaNbwwhR469Msc=
+		BMEkcIDvjDVvbBR5HL/WE2uyQ2M=
 		</data>
 		<key>Headers/LivenessFramework.h</key>
 		<data>
@@ -50,27 +50,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		bGW6p/PNlCIFbvQbhsfWmZA1cvI=
+		6xBdfFFKCQhJYh5G/URYlFaYinE=
+		</data>
+		<key>MiniFASNet.mlmodelc/analytics/coremldata.bin</key>
+		<data>
+		+m9JiJsYO8RSzmEEno+KWyBkrQ0=
+		</data>
+		<key>MiniFASNet.mlmodelc/coremldata.bin</key>
+		<data>
+		tUXSltPZmf3OjAp36osFnP8iagk=
+		</data>
+		<key>MiniFASNet.mlmodelc/metadata.json</key>
+		<data>
+		B/Ms6XZXLXmyFODUp4mQ/P/NsW8=
+		</data>
+		<key>MiniFASNet.mlmodelc/model.mil</key>
+		<data>
+		0oLOujnmiDOXsG4Gtk9G/gAWnsY=
+		</data>
+		<key>MiniFASNet.mlmodelc/weights/weight.bin</key>
+		<data>
+		W6DYrEhgU2orr+zD3c0PMbcNlV0=
 		</data>
 		<key>Modules/LivenessFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		6QwQnfYXnAG9QGIZrBgUq3gh1f0=
+		k03GAzDn6wtqpmHR5AkjxekBCTg=
 		</data>
 		<key>Modules/LivenessFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		KSmnQUCGiYNrFPw2IL29ea+5akM=
+		yGH+PAezh/Df+GrSlnXQOTUmtEM=
 		</data>
 		<key>Modules/LivenessFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		v2RjSETOrOZBq4GRHQAe/ZMZ1eA=
+		8pOVsBRbA8m3EA4LKrRnztk3JKc=
 		</data>
 		<key>Modules/LivenessFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		KSmnQUCGiYNrFPw2IL29ea+5akM=
+		yGH+PAezh/Df+GrSlnXQOTUmtEM=
 		</data>
 		<key>Modules/LivenessFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		R4g2novC7MUKxkZIkBqJYsVsE5o=
+		rRuNWSzojFsxTTbrv9DMPnoOFvI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -83,7 +103,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GLvXRRtGPm/V5U5EmrJiSsRJWWyyrBGrmvYXhI8araA=
+			W4wmDGfknM+6ugz/uRd0eaN2xXJdo12mquQusuQKEeE=
 			</data>
 		</dict>
 		<key>Base.lproj/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib</key>
@@ -139,14 +159,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6iEYUiajs5mSUjt95ZFd+hbuUzQdKbPDYN0hmObaY+M=
+			znllmUKwDmxrcA1wz9cgclNY/TOpczdQxAKGu8TyMJI=
 			</data>
 		</dict>
 		<key>Headers/LivenessFramework-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1z4NgctOHAL3pXj/4e89WxHgdchdXbK7HsU4Bor3E3s=
+			Udi0SHrB1/LY4sLWCdgYZBF+dJ32ocOYMzrdYnn3YVE=
 			</data>
 		</dict>
 		<key>Headers/LivenessFramework.h</key>
@@ -156,39 +176,74 @@
 			zPFFnOO45XqXOB8BLlAwzwHsOybiPru+wRw3S/SYLqE=
 			</data>
 		</dict>
+		<key>MiniFASNet.mlmodelc/analytics/coremldata.bin</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			2rDwZ2p2B2swXYqhNpEM7mTiD+z0MED/H0fQ+dzM/9g=
+			</data>
+		</dict>
+		<key>MiniFASNet.mlmodelc/coremldata.bin</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			MthT5XH5kGWwCpexqTmgxkAflBj6LogSq7hE0lJbq38=
+			</data>
+		</dict>
+		<key>MiniFASNet.mlmodelc/metadata.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			a7+PwMnqVIm42Y0R5RuYCnLCf1zdW87871UvoLFkwf0=
+			</data>
+		</dict>
+		<key>MiniFASNet.mlmodelc/model.mil</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			OkUzz8QzdLLPEJONuC83w1vFBRwpYa07/a+3cntbJvQ=
+			</data>
+		</dict>
+		<key>MiniFASNet.mlmodelc/weights/weight.bin</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			pljhcITwb003VpYHWNjh39TKogyC6BDoo1f/dc8hM0c=
+			</data>
+		</dict>
 		<key>Modules/LivenessFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NyG3eLTJ4CzZV6g/tmIRX6oqUdQUGXCe9MjGQjYFgBQ=
+			RwCCwatH6lRuCu8lb7p3A5sjN+LNj7v7gIJM47ZYJdY=
 			</data>
 		</dict>
 		<key>Modules/LivenessFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8J0EjNzuDif7914+kY7zyf31LaDEwy76NGEbHjjHSNQ=
+			rqgNsWz2j3F5DhvXG1L0aL4gQ9SbfnIhYQjchZbCgpo=
 			</data>
 		</dict>
 		<key>Modules/LivenessFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zbmNxauFiJOziRqoIPp2niIsEoL1e1Hml9YMAq/cPXM=
+			qc2FS/4iDMjYitZWY3NRZPR0tPC30rXuhX6EGd5YrIo=
 			</data>
 		</dict>
 		<key>Modules/LivenessFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8J0EjNzuDif7914+kY7zyf31LaDEwy76NGEbHjjHSNQ=
+			rqgNsWz2j3F5DhvXG1L0aL4gQ9SbfnIhYQjchZbCgpo=
 			</data>
 		</dict>
 		<key>Modules/LivenessFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mIosNrpNYaiC7npL10OjUUeOJGqaGPy3hhEObxuHp/A=
+			PrP7P6hIOrDLmqfCH0fuwkmpXFvmjgrNQFkwcfkGMow=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
